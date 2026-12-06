@@ -1,0 +1,190 @@
+[
+  {
+    "slug": "shenzhen_bigtech_vs_hometown_28",
+    "domain": "career",
+    "title_zh": "28岁大厂高压续约 vs 回二线城市稳定置业",
+    "title_en": "Renewing a High-Intensity Shenzhen Tech Offer at 28 vs Moving Closer to Home",
+    "dilemma_summary": "存款45万、面临长期加班与体能下滑，是继续留在深圳冲刺职级晋升，还是回省会城市降薪换取生活节奏与安居？",
+    "citations": [
+      {
+        "citation_id": "zh_cite_01",
+        "question_title": "离开一线城市大厂回老家省会工作的人，三年后后悔了吗？",
+        "author_label": "知乎答主 · 7年后端工程师",
+        "excerpt": "薪资腰斩是真实的，但通勤从单程70分钟缩到20分钟后，睡眠与家庭陪伴感明显回升；关键在于回去前先锁好对口岗位。",
+        "url": "https://www.zhihu.com/question/452819302",
+        "stance": "pro_b"
+      },
+      {
+        "citation_id": "zh_cite_02",
+        "question_title": "为什么很多人在30岁前还是咬牙留在一线大厂？",
+        "author_label": "知乎答主 · 产品负责人",
+        "excerpt": "一线核心业务的复杂度与履历背书，在未来五年跳槽时仍有显著溢价；但必须设定明确的储蓄与身体止损线。",
+        "url": "https://www.zhihu.com/question/518294016",
+        "stance": "pro_a"
+      }
+    ],
+    "beats": [
+      {
+        "beat_index": 1,
+        "prompt": "面对续约谈判窗口与省会龙头企业的平级邀约，你的第一步决策是？",
+        "choice_a_label": "留在深圳续约核心组，设定两年晋升与储蓄止损线",
+        "choice_b_label": "接受省会企业Offer，把45万积蓄作为低压力安居启动金",
+        "outcomes_a": [
+          {
+            "branch_id": "a1",
+            "title": "成功晋升但精力透支临界",
+            "probability_pct": 58,
+            "summary": "现金流快速增厚，但高强度排期迫使你推迟个人生活计划。",
+            "state_deltas": {
+              "savings": 22,
+              "energy": -18,
+              "clarity": 8
+            },
+            "supporting_citation_ids": [
+              "zh_cite_02"
+            ]
+          },
+          {
+            "branch_id": "a2",
+            "title": "业务调整导致晋升延迟",
+            "probability_pct": 42,
+            "summary": "大盘收缩下名额收紧，虽然攒下更多本金，但两年后仍需重新面对去留。",
+            "state_deltas": {
+              "savings": 14,
+              "energy": -24,
+              "clarity": -4
+            },
+            "supporting_citation_ids": [
+              "zh_cite_01",
+              "zh_cite_02"
+            ]
+          }
+        ],
+        "outcomes_b": [
+          {
+            "branch_id": "b1",
+            "title": "平稳落地省会核心团队",
+            "probability_pct": 64,
+            "summary": "房租与通勤负担骤降，身心状态恢复，职业天花板虽变窄但可控。",
+            "state_deltas": {
+              "savings": 6,
+              "energy": 20,
+              "clarity": 15
+            },
+            "supporting_citation_ids": [
+              "zh_cite_01"
+            ]
+          },
+          {
+            "branch_id": "b2",
+            "title": "管理文化水土不服",
+            "probability_pct": 36,
+            "summary": "地方企业流程节奏与大厂差异较大，前半年需要重新适应汇报与协作方式。",
+            "state_deltas": {
+              "savings": 4,
+              "energy": 8,
+              "clarity": -6
+            },
+            "supporting_citation_ids": [
+              "zh_cite_01"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "bootstrapped_indie_vs_fulltime_pm",
+    "domain": "venture",
+    "title_zh": "攒够12个月生活费独立开发 vs 留在稳定岗位副业试水",
+    "title_en": "12-Month Runway Full-Time Indie Launch vs Nights-and-Weekends Validation",
+    "dilemma_summary": "手头AI工具原型已有首批种子用户询问付费，是辞职全力冲刺窗口期，还是保持主业现金流先验证首笔MRR？",
+    "citations": [
+      {
+        "citation_id": "zh_cite_03",
+        "question_title": "独立开发者全职之前最应该验证什么指标？",
+        "author_label": "知乎答主 · 独立SaaS创作者",
+        "excerpt": "调查问卷的好评毫无意义，在职期间哪怕跑通5到10个真实付费客户，全职后的心理稳定度完全不同。",
+        "url": "https://www.zhihu.com/question/612049581",
+        "stance": "pro_b"
+      },
+      {
+        "citation_id": "zh_cite_04",
+        "question_title": "全职独立开发一年没做成，再回职场难吗？",
+        "author_label": "知乎答主 · 连续创业者",
+        "excerpt": "提前设好9个月无正向现金流就止损回职场的红线，把完整产品闭环写进履历，部分中型团队反而认可这种端到端能力。",
+        "url": "https://www.zhihu.com/question/589310247",
+        "stance": "tradeoff"
+      }
+    ],
+    "beats": [
+      {
+        "beat_index": 1,
+        "prompt": "面对竞品加速迭代与个人精力上限，你如何跨出第一步？",
+        "choice_a_label": "定下9个月止损红线，全职投入产品商业化闭环",
+        "choice_b_label": "保留主业现金流，用90天周末冲刺首批20位付费用户",
+        "outcomes_a": [
+          {
+            "branch_id": "v_a1",
+            "title": "快速跑通垂直利基付费闭环",
+            "probability_pct": 45,
+            "summary": "全天候响应用户反馈让转化率翻倍，第6个月覆盖基础生活开销。",
+            "state_deltas": {
+              "savings": -8,
+              "energy": -10,
+              "clarity": 22
+            },
+            "supporting_citation_ids": [
+              "zh_cite_04"
+            ]
+          },
+          {
+            "branch_id": "v_a2",
+            "title": "获客慢于预期并触发止损线",
+            "probability_pct": 55,
+            "summary": "研发顺利但冷启动获客耗时，第9个月按计划带着上线作品重返职场面试。",
+            "state_deltas": {
+              "savings": -26,
+              "energy": -14,
+              "clarity": 10
+            },
+            "supporting_citation_ids": [
+              "zh_cite_03",
+              "zh_cite_04"
+            ]
+          }
+        ],
+        "outcomes_b": [
+          {
+            "branch_id": "v_b1",
+            "title": "零断粮压力下验证真实付费意愿",
+            "probability_pct": 62,
+            "summary": "虽然迭代较慢，但首批真实订阅证明了留存，为后续是否全职提供了硬数据。",
+            "state_deltas": {
+              "savings": 12,
+              "energy": -12,
+              "clarity": 18
+            },
+            "supporting_citation_ids": [
+              "zh_cite_03"
+            ]
+          },
+          {
+            "branch_id": "v_b2",
+            "title": "双线作战导致副业推进停滞",
+            "probability_pct": 38,
+            "summary": "主业突发项目挤占周末，原型停留在半成品，但也避免了盲目辞职亏损。",
+            "state_deltas": {
+              "savings": 14,
+              "energy": -8,
+              "clarity": 4
+            },
+            "supporting_citation_ids": [
+              "zh_cite_03"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

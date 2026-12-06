@@ -1,0 +1,14 @@
+PROPRIETARY EVALUATION LICENSE (ALL RIGHTS RESERVED)
+
+Copyright (c) 2026 Bryan Tjandra (郑明恩), Phan Ngoc Anh (Mia) & Unfoldia (https://getunfoldia.com).
+All Rights Reserved.
+
+1. PURPOSE OF PUBLIC REPOSITORY
+This repository contains the official submission documentation, Zhihu OAuth 2.0 & Real-Answer Provenance protocol schemas, public data contracts, and verification test suite for "WHAT IF? (如果当初 · 人生推演沙盒)" in Zhihu Hackathon Season 3 (知乎黑客松第三季).
+
+2. RESTRICTIONS
+No permission is granted to copy, fork for commercial or competitive deployment, redistribute, reverse-engineer, scrape, sublicense, or create derivative works from the product design, visual assets, scenario structures, or protocol specifications contained herein without prior written consent from the copyright holders.
+
+3. PROTECTED CORE ENGINE
+The full 3D interactive simulation frontend, multi-stage probabilistic reasoning prompts, and scenario authoring pipelines are maintained in Unfoldia's private repository and cloud runtime to protect original intellectual property. Judges and users may experience the full live application at:
+https://getunfoldia.com/whatif/
